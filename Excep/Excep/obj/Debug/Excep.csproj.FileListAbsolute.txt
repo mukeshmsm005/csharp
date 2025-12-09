@@ -1,0 +1,8 @@
+D:\UNIQ TECH\C SHARP\Excep\Excep\bin\Debug\Excep.exe.config
+D:\UNIQ TECH\C SHARP\Excep\Excep\bin\Debug\Excep.exe
+D:\UNIQ TECH\C SHARP\Excep\Excep\bin\Debug\Excep.pdb
+D:\UNIQ TECH\C SHARP\Excep\Excep\obj\Debug\Excep.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\Excep\Excep\obj\Debug\Excep.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\Excep\Excep\obj\Debug\Excep.exe
+D:\UNIQ TECH\C SHARP\Excep\Excep\obj\Debug\Excep.pdb
+D:\UNIQ TECH\C SHARP\Excep\Excep\obj\Debug\Excep.exe.config

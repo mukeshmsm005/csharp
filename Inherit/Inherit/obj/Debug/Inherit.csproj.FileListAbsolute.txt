@@ -1,0 +1,7 @@
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\bin\Debug\Inherit.exe.config
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\bin\Debug\Inherit.exe
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\bin\Debug\Inherit.pdb
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\obj\Debug\Inherit.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\obj\Debug\Inherit.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\obj\Debug\Inherit.exe
+D:\UNIQ TECH\C SHARP\Inherit\Inherit\obj\Debug\Inherit.pdb

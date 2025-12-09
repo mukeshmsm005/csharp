@@ -1,0 +1,8 @@
+D:\UNIQ TECH\C SHARP\String\String\bin\Debug\String.exe.config
+D:\UNIQ TECH\C SHARP\String\String\bin\Debug\String.exe
+D:\UNIQ TECH\C SHARP\String\String\bin\Debug\String.pdb
+D:\UNIQ TECH\C SHARP\String\String\obj\Debug\String.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\String\String\obj\Debug\String.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\String\String\obj\Debug\String.exe
+D:\UNIQ TECH\C SHARP\String\String\obj\Debug\String.pdb
+D:\UNIQ TECH\C SHARP\String\String\obj\Debug\String.exe.config

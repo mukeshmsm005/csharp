@@ -1,0 +1,7 @@
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\bin\Debug\PolymorphismATMtask.exe.config
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\bin\Debug\PolymorphismATMtask.exe
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\bin\Debug\PolymorphismATMtask.pdb
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\obj\Debug\PolymorphismATMtask.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\obj\Debug\PolymorphismATMtask.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\obj\Debug\PolymorphismATMtask.exe
+D:\UNIQ TECH\C SHARP\PolymorphismATMTask\PolymorphismATMtask\obj\Debug\PolymorphismATMtask.pdb

@@ -1,0 +1,7 @@
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\bin\Debug\Delegates.exe.config
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\bin\Debug\Delegates.exe
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\bin\Debug\Delegates.pdb
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\obj\Debug\Delegates.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\obj\Debug\Delegates.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\obj\Debug\Delegates.exe
+D:\UNIQ TECH\C SHARP\Delegates\Delegates\obj\Debug\Delegates.pdb

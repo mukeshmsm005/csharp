@@ -1,0 +1,8 @@
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\bin\Debug\Encaps.exe.config
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\bin\Debug\Encaps.exe
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\bin\Debug\Encaps.pdb
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\obj\Debug\Encaps.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\obj\Debug\Encaps.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\obj\Debug\Encaps.exe
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\obj\Debug\Encaps.pdb
+D:\UNIQ TECH\C SHARP\Encaps\Encaps\obj\Debug\Encaps.exe.config

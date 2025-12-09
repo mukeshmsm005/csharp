@@ -1,0 +1,7 @@
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\bin\Debug\Anonymous.exe.config
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\bin\Debug\Anonymous.exe
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\bin\Debug\Anonymous.pdb
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\obj\Debug\Anonymous.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\obj\Debug\Anonymous.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\obj\Debug\Anonymous.exe
+D:\UNIQ TECH\C SHARP\Anonymous\Anonymous\obj\Debug\Anonymous.pdb

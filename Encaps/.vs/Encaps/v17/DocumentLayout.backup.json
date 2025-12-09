@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\UNIQ TECH\\C SHARP\\Encaps\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7FEC7879-37B5-461A-889B-4409C4C89095}|Encaps\\Encaps.csproj|d:\\uniq tech\\c sharp\\encaps\\encaps\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FEC7879-37B5-461A-889B-4409C4C89095}|Encaps\\Encaps.csproj|solutionrelative:encaps\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\UNIQ TECH\\C SHARP\\Encaps\\Encaps\\Program.cs",
+              "RelativeDocumentMoniker": "Encaps\\Program.cs",
+              "ToolTip": "D:\\UNIQ TECH\\C SHARP\\Encaps\\Encaps\\Program.cs",
+              "RelativeToolTip": "Encaps\\Program.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowCsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T10:38:14.812Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

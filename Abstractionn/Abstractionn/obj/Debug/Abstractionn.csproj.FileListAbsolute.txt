@@ -1,0 +1,8 @@
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\bin\Debug\Abstractionn.exe.config
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\bin\Debug\Abstractionn.exe
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\bin\Debug\Abstractionn.pdb
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\obj\Debug\Abstractionn.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\obj\Debug\Abstractionn.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\obj\Debug\Abstractionn.exe
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\obj\Debug\Abstractionn.pdb
+D:\UNIQ TECH\C SHARP\Abstractionn\Abstractionn\obj\Debug\Abstractionn.exe.config

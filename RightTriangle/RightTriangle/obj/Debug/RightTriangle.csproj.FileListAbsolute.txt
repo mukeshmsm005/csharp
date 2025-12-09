@@ -1,0 +1,8 @@
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\bin\Debug\RightTriangle.exe.config
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\bin\Debug\RightTriangle.exe
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\bin\Debug\RightTriangle.pdb
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\obj\Debug\RightTriangle.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\obj\Debug\RightTriangle.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\obj\Debug\RightTriangle.exe
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\obj\Debug\RightTriangle.pdb
+D:\UNIQ TECH\C SHARP\RightTriangle\RightTriangle\obj\Debug\RightTriangle.exe.config

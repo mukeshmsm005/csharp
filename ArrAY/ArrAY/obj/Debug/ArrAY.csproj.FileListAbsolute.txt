@@ -1,0 +1,8 @@
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\bin\Debug\ArrAY.exe.config
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\bin\Debug\ArrAY.exe
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\bin\Debug\ArrAY.pdb
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\obj\Debug\ArrAY.csproj.AssemblyReference.cache
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\obj\Debug\ArrAY.csproj.CoreCompileInputs.cache
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\obj\Debug\ArrAY.exe
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\obj\Debug\ArrAY.pdb
+D:\UNIQ TECH\C SHARP\ArrAY\ArrAY\obj\Debug\ArrAY.exe.config
